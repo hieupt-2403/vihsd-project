@@ -1,0 +1,19 @@
+# Xử lý dữ liệu và mô hình cơ bản (CPU)
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Deep Learning & Hugging Face (huấn luyện trên Colab GPU)
+torch
+transformers
+datasets
+accelerate
+sentencepiece
+
+# Xử lý ngôn ngữ tự nhiên tiếng Việt
+underthesea
+
+# Demo & kiểm thử
+gradio
+pytest

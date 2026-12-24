@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+out/
+models/
+data/
+errors_*.csv
+*.zip
+*.safetensors
+*.bin
+*.pt
