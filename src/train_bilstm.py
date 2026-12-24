@@ -35,7 +35,8 @@ def prepare_texts(texts, teen=True, seg=True):
 def build_vocab(train_texts, min_freq=2):
     """Xây từ vựng CHỈ từ tập train: 0=<pad>, 1=<unk>."""
     freq = Counter(word for text in train_texts for word in text.split())
-    return {word: idx + 2 for idx, (word, count) in enumerate(freq.items()) if count >= min_freq}
+    words = [word for word, count in freq.items() if count >= min_freq]
+    return {word: idx + 2 for idx, word in enumerate(words)}
 
 
 def encode_texts(texts, vocab, max_len=100):
